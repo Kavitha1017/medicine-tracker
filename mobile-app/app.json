@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Medicine Tracker",
+    "slug": "medicine-tracker",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.anonymous.medicinetracker",
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 33,
+            "targetSdkVersion": 33,
+            "buildToolsVersion": "33.0.0"
+          }
+        }
+      ]
+    ]
+  }
+}
